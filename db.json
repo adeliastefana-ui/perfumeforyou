@@ -1,0 +1,198 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Miss Dior Essence Dior",
+      "description": "Цветочный, свежий аромат с нотами ириса и жасмина",
+      "price": 17900,
+      "categories": [
+        "цветочный",
+        "свежий"
+      ],
+      "image": "assets/images/missdioressence.jpg",
+      "volume": 100,
+      "stock": "available",
+      "rating": 4.8,
+      "quantity": 10
+    },
+    {
+      "id": 2,
+      "name": "Black Opium Over Red YSL",
+      "description": "Сладкий, восточный аромат с кофе и ванилью",
+      "price": 15500,
+      "categories": [
+        "сладкий",
+        "восточный"
+      ],
+      "image": "assets/images/opiumysl.avif",
+      "volume": 90,
+      "stock": "available",
+      "rating": 4.5,
+      "quantity": 10
+    },
+    {
+      "id": 3,
+      "name": "Reine de Nuit Byredo",
+      "description": "Таинственный, ночной аромат с пачули и амброй",
+      "price": 35900,
+      "categories": [
+        "ночной",
+        "восточный"
+      ],
+      "image": "assets/images/reinedenuit.avif",
+      "volume": 100,
+      "stock": "low",
+      "rating": 4.9,
+      "quantity": 2
+    },
+    {
+      "id": 4,
+      "name": "Dolce&Gabbana The Only One 2",
+      "description": "Ягодная романтика с кофейной глубиной и тёплой, дорогой базой",
+      "price": 7500,
+      "categories": [
+        "ночной",
+        "сладкий"
+      ],
+      "image": "assets/images/theonlyone.avif",
+      "volume": 50,
+      "stock": "available",
+      "rating": 4.3,
+      "quantity": 10
+    },
+    {
+      "id": 5,
+      "name": "The House of Oud Empathy",
+      "description": "Немного малины, табак, много уда и мокрых деревяшек",
+      "price": 18900,
+      "categories": [
+        "свежий",
+        "цветочный"
+      ],
+      "image": "assets/images/empathy.avif",
+      "volume": 100,
+      "stock": "out",
+      "rating": 4.7,
+      "quantity": 0
+    },
+    {
+      "id": 6,
+      "name": "Parfums de Marly Delina Exclusif",
+      "description": "Нежный цветочный женский аромат",
+      "price": 29500,
+      "categories": [
+        "цветочный",
+        "сладкий"
+      ],
+      "image": "assets/images/delinaexl.avif",
+      "volume": 75,
+      "stock": "available",
+      "rating": 4.9,
+      "quantity": 10
+    },
+    {
+      "id": 7,
+      "name": "Guerlain Rose Cherie",
+      "description": "Сладкий чувственный аромат с розой",
+      "price": 49800,
+      "categories": [
+        "цветочный",
+        "восточный"
+      ],
+      "image": "assets/images/rosecherie.avif",
+      "volume": 100,
+      "stock": "low",
+      "rating": 4.8,
+      "quantity": 2
+    },
+    {
+      "id": 8,
+      "name": "Laurent Mazzone Sensual Orchid",
+      "description": "Ванильный восточный аромат",
+      "price": 21700,
+      "categories": [
+        "сладкий",
+        "цветочный"
+      ],
+      "image": "assets/images/sensualorchid.avif",
+      "volume": 100,
+      "stock": "available",
+      "rating": 4.4,
+      "quantity": 10
+    },
+    {
+      "id": 9,
+      "name": "Gritti Adele",
+      "description": "Аромат с османтусом и жасмином",
+      "price": 14900,
+      "categories": [
+        "восточный",
+        "цветочный"
+      ],
+      "image": "assets/images/adele.avif",
+      "volume": 50,
+      "stock": "available",
+      "rating": 4.2,
+      "quantity": 10
+    },
+    {
+      "id": 10,
+      "name": "Chanel Coco Mademoiselle",
+      "description": "Классический цветочный аромат",
+      "price": 12500,
+      "categories": [
+        "цветочный",
+        "свежий"
+      ],
+      "image": "assets/images/chanel.avif",
+      "volume": 100,
+      "stock": "out",
+      "rating": 4.6,
+      "quantity": 0
+    },
+    {
+      "id": 11,
+      "name": "PerfumeForYou Rose Lumière",
+      "description": "Нежная роза, пион и белый мускус",
+      "price": 8900,
+      "categories": [
+        "цветочный",
+        "свежий"
+      ],
+      "image": "assets/images/rose-lumiere.jpg",
+      "volume": 50,
+      "stock": "available",
+      "rating": 4.5,
+      "quantity": 8
+    },
+    {
+      "id": 12,
+      "name": "PerfumeForYou Ocean Mist",
+      "description": "Морской бриз, цитрус и кедр",
+      "price": 6900,
+      "categories": [
+        "свежий"
+      ],
+      "image": "assets/images/ocean-mist.jpg",
+      "volume": 50,
+      "stock": "available",
+      "rating": 4.4,
+      "quantity": 12
+    },
+    {
+      "id": 13,
+      "name": "PerfumeForYou Amber Velvet",
+      "description": "Тёплая амбра, ваниль и пряности",
+      "price": 11900,
+      "categories": [
+        "восточный",
+        "сладкий"
+      ],
+      "image": "assets/images/amber-velvet.jpg",
+      "volume": 75,
+      "stock": "low",
+      "rating": 4.7,
+      "quantity": 2
+    }
+  ]
+}
